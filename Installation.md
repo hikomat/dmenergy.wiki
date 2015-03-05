@@ -40,7 +40,7 @@ deactivate
 
 ### Upgrade pip and setuptools
 
-It may be the case that pip and setuptools version for the package setup is outdated. Before installation You should check for updates and upgrade these packages.
+It may be the case that pip and setuptools are outdated. Before installation You should check for updates and upgrade these packages with the following command.
 
 ```
 pip install --upgrade pip setuptools
