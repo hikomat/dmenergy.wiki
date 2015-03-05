@@ -56,7 +56,7 @@ pip install -e .
 
 This way everything that changes in during the development takes effect instantly.
 
-To install requirements for the development version issue the following command.
+To install requirements for the __development__ version issue the following command.
 
 ```
 pip install -r requirements-dev.txt
