@@ -23,12 +23,10 @@ If You want to work on the package You always have to activate the virtualenv be
 ### Install numpy, scipy, scikit-learn separately to virtualenv.
 
 ```
-pip install numpy
-pip isntall scipy
-pip install scikit-learn
+pip install numpy scipy scikit-learn
 ```
 
-### Install dmenergy
+### Install dmenergy package
 
 ```
 pip install -e .
